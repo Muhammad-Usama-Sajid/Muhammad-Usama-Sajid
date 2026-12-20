@@ -11,7 +11,7 @@ For several years I have designed websites for clients on Squarespace, Shopify, 
 ### 1. [AI Website Builder: Squarespace · Shopify · Wix](https://github.com/Muhammad-Usama-Sajid/ai-website-builder) ⭐ my hardest project
 A local web-agency system. Client orders come in on a **Trello-style board**, AI writes the strategy, copy and design, and the tool builds the site natively on the platform. Then it checks the build against the design, pixel by pixel. **Squarespace has no API, MCP or CLI, so I reverse-engineered its editor**: I read 223 of its JavaScript bundles and call its internal endpoints from a signed-in browser. The board installs on a phone as an app, so I manage everything from my phone.
 `Node.js` `Playwright/CDP` `Chrome extension + PWA` `OpenCV` `Cloudflare Tunnel` · ~110k lines · 2,000+ tests
-**AI cost:** $0.31–$4.70 per AI session, and $5–$24 per finished page.
+**AI cost:** about **$15 per complete website**.
 
 ### 2. [SEO Command Center](https://github.com/Muhammad-Usama-Sajid/seo-command-center)
 A free-first SEO engine for Windows. It runs 160+ audit checks, Lighthouse, Search Console analytics, keyword and backlink tools, AI-search visibility tracking and scheduled site watches. It also fixes sites, but **nothing reaches a live site until a person approves it**. It audits WordPress, **Shopify, Wix**, Squarespace and Webflow sites.
