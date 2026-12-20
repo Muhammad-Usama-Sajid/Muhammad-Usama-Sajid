@@ -9,7 +9,7 @@ For several years I have designed websites for clients on Squarespace, Shopify, 
 ## 🛠️ Featured projects
 
 ### 1. [AI Website Builder: Squarespace · Shopify · Wix](https://github.com/Muhammad-Usama-Sajid/ai-website-builder) ⭐ my hardest project
-A local web-agency system. Client orders come in on a **Trello-style board**, AI writes the strategy, copy and design, and the tool builds the site natively on the platform. Then it checks the build against the design, pixel by pixel. **Squarespace has no API, MCP or CLI, so I reverse-engineered its editor**: I read 223 of its JavaScript bundles and call its internal endpoints from a signed-in browser. The board installs on a phone as an app, so I manage everything from my phone.
+A local web-agency system. Client orders come in on a **Trello-style board**, AI writes the strategy, copy and design, and the tool builds the site natively on the platform. Then it checks the build against the design, pixel by pixel. **Squarespace has no public API, MCP server, CLI or SDK for building pages, so the tool automates its editor from a signed-in browser session.** The board installs on a phone as an app, so I manage everything from my phone.
 `Node.js` `Playwright/CDP` `Chrome extension + PWA` `OpenCV` `Cloudflare Tunnel` · ~110k lines · 2,000+ tests
 **AI cost:** about **$15 per complete website**.
 
@@ -29,7 +29,7 @@ An offline desktop video editor with **Premiere Pro–style** editing (multitrac
 
 **Languages:** Python · JavaScript / TypeScript · PHP · HTML / CSS · SQL
 **Web platforms:** Squarespace · Shopify (Liquid, CLI, Admin API) · Wix (Studio, MCP) · WordPress
-**Engineering:** browser automation (Playwright, CDP) · reverse-engineering web apps · REST APIs and FastAPI · Chrome extensions and PWAs · desktop apps (Qt) · FFmpeg and media pipelines · automated testing
+**Engineering:** browser automation (Playwright, CDP) · automating complex web apps · REST APIs and FastAPI · Chrome extensions and PWAs · desktop apps (Qt) · FFmpeg and media pipelines · automated testing
 **AI:** LLM agents with tool use · MCP servers · local models (Ollama, llama.cpp) · token and cost budgeting · prompt-injection safety
 
 ## 📫 Contact
